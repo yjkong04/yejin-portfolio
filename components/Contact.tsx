@@ -44,9 +44,12 @@ export default function Contact() {
           ))}
         </ul>
 
-        <p className="mt-16 font-mono text-xs text-[var(--muted)]">
-          © {new Date().getFullYear()} {profile.name}. Built with Next.js.
-        </p>
+        <div className="mt-16 flex flex-col gap-2 font-mono text-xs text-[var(--muted)]">
+          <p>Elsewhere: tennis, mostly.</p>
+          <p>
+            © {new Date().getFullYear()} {profile.name}. Built with Next.js.
+          </p>
+        </div>
       </div>
     </section>
   );
