@@ -22,7 +22,7 @@ export default function ProjectGrid() {
       <div className="mx-auto max-w-5xl">
         <div className="flex flex-col gap-3 mb-10">
           <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-            02 / projects
+            03 / projects
           </p>
           <h2 className="text-3xl font-semibold tracking-tight text-[var(--text)]">
             What I&apos;ve been building.

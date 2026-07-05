@@ -3,7 +3,7 @@ import { profile } from "@/data/profile";
 const links = [
   { label: "Email", href: `mailto:${profile.email}`, value: profile.email },
   { label: "GitHub", href: profile.githubUrl, value: "@yjkong04" },
-  { label: "LinkedIn", href: profile.linkedinUrl, value: "yejinkong" },
+  { label: "LinkedIn", href: profile.linkedinUrl, value: "yejin-kong" },
 ];
 
 export default function Contact() {
@@ -14,7 +14,7 @@ export default function Contact() {
     >
       <div className="mx-auto max-w-5xl">
         <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-          04 / contact
+          05 / contact
         </p>
         <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
           Let&apos;s talk.

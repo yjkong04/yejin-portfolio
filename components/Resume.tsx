@@ -33,7 +33,7 @@ export default function Resume() {
         <div className="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-16">
           <div>
             <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-              03 / resume
+              04 / resume
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
               The short version.
