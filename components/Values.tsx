@@ -17,31 +17,28 @@ export default function Values() {
   return (
     <section
       id="care"
-      className="px-6 py-24 sm:py-32 border-t border-[var(--border)]"
+      className="px-6 py-24 sm:py-28 bg-[var(--surface)] border-t border-[var(--border)]"
     >
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-6xl">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-            02 / care
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
+            02 — Care
           </p>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--text)]">
+          <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
             What I care about.
           </h2>
         </div>
 
-        <ol className="mt-14 grid gap-10 md:grid-cols-3 md:gap-8">
+        <ol className="mt-16 grid gap-12 md:grid-cols-3 md:gap-10">
           {principles.map((p, i) => (
-            <li
-              key={p.title}
-              className="border-t border-[var(--border)] pt-6"
-            >
-              <span className="font-mono text-xs text-[var(--muted)]">
+            <li key={p.title} className="border-t border-[var(--text)] pt-6">
+              <span className="font-mono text-xs tracking-widest text-[var(--muted)]">
                 0{i + 1}
               </span>
-              <h3 className="mt-3 text-lg font-semibold text-[var(--text)] leading-snug">
+              <h3 className="font-display mt-4 text-2xl leading-snug text-[var(--text)]">
                 {p.title}
               </h3>
-              <p className="mt-3 text-[var(--muted)] leading-relaxed">
+              <p className="mt-4 leading-relaxed text-[var(--muted)]">
                 {p.body}
               </p>
             </li>

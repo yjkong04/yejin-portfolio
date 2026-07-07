@@ -2,37 +2,26 @@ import { profile } from "@/data/profile";
 
 export default function About() {
   return (
-    <section id="about" className="px-6 py-24 sm:py-32">
-      <div className="mx-auto max-w-5xl">
-        <div className="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-16">
+    <section id="about" className="px-6 py-24 sm:py-28 border-t border-[var(--border)]">
+      <div className="mx-auto max-w-6xl">
+        <div className="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-20">
           <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-              01 / about
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
+              01 — About
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
-              Two disciplines,
-              <br />
-              one question.
+            <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
+              Two disciplines, one&nbsp;question.
             </h2>
           </div>
-          <div className="space-y-5 text-lg text-[var(--muted)] leading-relaxed">
+          <div className="space-y-6 text-lg leading-relaxed text-[var(--text)] max-w-prose">
             {profile.bio.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
+              <p key={i} className={i === 0 ? "" : "text-[var(--muted)]"}>
+                {paragraph}
+              </p>
             ))}
-            <div className="flex flex-wrap gap-2 pt-2">
-              <span className="rounded-full border border-[var(--border)] px-3 py-1 font-mono text-xs text-[var(--text)]">
-                Genome Biology
-              </span>
-              <span className="rounded-full border border-[var(--border)] px-3 py-1 font-mono text-xs text-[var(--text)]">
-                Sociology
-              </span>
-              <span className="rounded-full border border-[var(--border)] px-3 py-1 font-mono text-xs text-[var(--text)]">
-                UofT &apos;27
-              </span>
-              <span className="rounded-full border border-[var(--border)] px-3 py-1 font-mono text-xs text-[var(--text)]">
-                {profile.location}
-              </span>
-            </div>
+            <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] pt-4">
+              Genome Biology · Sociology · UofT &rsquo;27 · {profile.location}
+            </p>
           </div>
         </div>
       </div>
