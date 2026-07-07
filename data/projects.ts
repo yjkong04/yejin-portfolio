@@ -14,25 +14,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "gbrain",
-    title: "gbrain",
-    blurb: "A personal knowledge brain CLI backed by Postgres-native RAG.",
-    description:
-      "Bun + TypeScript CLI I use daily. Ingests notes, papers, and conversations into Postgres with pgvector, then answers questions across them. Built because Notion+ChatGPT wasn't enough.",
-    tags: ["Tools", "ML"],
-    year: 2026,
-    githubUrl: "https://github.com/yjkong04/gbrain",
-  },
-  {
-    slug: "placeholder-biomedical-ml",
-    title: "Biomedical ML project (placeholder)",
-    blurb: "Replace with your first real biomedical ML project.",
-    description:
-      "Short paragraph describing the problem, the dataset, the model choice, and one result recruiters would find interesting. Keep it under 3 sentences.",
-    tags: ["ML", "Biomedical"],
-    year: 2026,
-  },
-  {
     slug: "placeholder-data-viz",
     title: "Data project (placeholder)",
     blurb: "Replace with a data / analysis project.",
