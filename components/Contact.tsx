@@ -1,11 +1,5 @@
 import { profile } from "@/data/profile";
 
-const links = [
-  { label: "Email", href: `mailto:${profile.email}`, value: profile.email },
-  { label: "GitHub", href: profile.githubUrl, value: "@yjkong04" },
-  { label: "LinkedIn", href: profile.linkedinUrl, value: "yejinkong" },
-];
-
 export default function Contact() {
   return (
     <section
@@ -14,7 +8,7 @@ export default function Contact() {
     >
       <div className="mx-auto max-w-5xl">
         <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-          04 / contact
+          05 / contact
         </p>
         <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
           Let&apos;s talk.
@@ -24,29 +18,24 @@ export default function Contact() {
           way to reach me is email.
         </p>
 
-        <ul className="mt-10 divide-y divide-[var(--border)] border-y border-[var(--border)]">
-          {links.map((link) => (
-            <li key={link.label}>
-              <a
-                href={link.href}
-                target={link.href.startsWith("mailto:") ? undefined : "_blank"}
-                rel={link.href.startsWith("mailto:") ? undefined : "noreferrer"}
-                className="group flex items-center justify-between py-5 hover:text-[var(--accent)] transition-colors"
-              >
-                <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] group-hover:text-[var(--accent)]">
-                  {link.label}
-                </span>
-                <span className="text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
-                  {link.value} →
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <a
+          href={`mailto:${profile.email}`}
+          className="group mt-10 flex items-baseline gap-4 border-y border-[var(--border)] py-6 hover:text-[var(--accent)] transition-colors"
+        >
+          <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] group-hover:text-[var(--accent)]">
+            Email
+          </span>
+          <span className="text-lg text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
+            {profile.email} →
+          </span>
+        </a>
 
-        <p className="mt-16 font-mono text-xs text-[var(--muted)]">
-          © {new Date().getFullYear()} {profile.name}. Built with Next.js.
-        </p>
+        <div className="mt-16 flex flex-col gap-2 font-mono text-xs text-[var(--muted)]">
+          <p>Elsewhere: tennis, mostly.</p>
+          <p>
+            © {new Date().getFullYear()} {profile.name}. Built with Next.js.
+          </p>
+        </div>
       </div>
     </section>
   );

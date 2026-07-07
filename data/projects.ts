@@ -14,32 +14,25 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "gbrain",
-    title: "gbrain",
-    blurb: "A personal knowledge brain CLI backed by Postgres-native RAG.",
+    slug: "kramer-classifier",
+    title: "Kramer Classifier",
+    blurb:
+      "Neonatal jaundice severity classification via transfer learning on HAM10000.",
     description:
-      "Bun + TypeScript CLI I use daily. Ingests notes, papers, and conversations into Postgres with pgvector, then answers questions across them. Built because Notion+ChatGPT wasn't enough.",
-    tags: ["Tools", "ML"],
-    year: 2026,
-    githubUrl: "https://github.com/yjkong04/gbrain",
-  },
-  {
-    slug: "placeholder-biomedical-ml",
-    title: "Biomedical ML project (placeholder)",
-    blurb: "Replace with your first real biomedical ML project.",
-    description:
-      "Short paragraph describing the problem, the dataset, the model choice, and one result recruiters would find interesting. Keep it under 3 sentences.",
+      "End-to-end clinical-CNN pipeline: 7-class Kramer-zone staging with class-weighted training, calibration analysis (ECE 0.083), brightness-proxy fairness audit, lighting-robustness augmentation, and temperature scaling. 72.4% test accuracy; minority-class recall improved 2–9× over the unweighted baseline.",
     tags: ["ML", "Biomedical"],
     year: 2026,
+    githubUrl: "https://github.com/yjkong04/neonatal-ml-learning/tree/main/projects/kramer-classifier",
   },
   {
-    slug: "placeholder-data-viz",
-    title: "Data project (placeholder)",
-    blurb: "Replace with a data / analysis project.",
+    slug: "neovault-database",
+    title: "NeoVault",
+    blurb: "An open-access neonatal database.",
     description:
-      "Something quantitative — an EDA, a dashboard, a statistical study. Say what the question was and what the answer looked like.",
-    tags: ["Data"],
+      "Python-based dataset assembly for neonatal research: a public, reusable data layer that neonatal ML work can build on. In active development.",
+    tags: ["Data", "Biomedical"],
     year: 2026,
+    githubUrl: "https://github.com/yjkong04/neovault-database",
   },
   {
     slug: "placeholder-sociology",
