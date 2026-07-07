@@ -15,35 +15,38 @@ const principles = [
 
 export default function Values() {
   return (
-    <section id="care" className="px-6 py-24 sm:py-32 border-t border-[var(--border)]">
+    <section
+      id="care"
+      className="px-6 py-24 sm:py-32 border-t border-[var(--border)]"
+    >
       <div className="mx-auto max-w-5xl">
-        <div className="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-16">
-          <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-              02 / care
-            </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
-              What I care about.
-            </h2>
-          </div>
-          <ol className="space-y-10">
-            {principles.map((p, i) => (
-              <li key={p.title} className="grid grid-cols-[auto_1fr] gap-5">
-                <span className="font-mono text-xs text-[var(--muted)] pt-1.5">
-                  0{i + 1}
-                </span>
-                <div>
-                  <h3 className="text-lg font-semibold text-[var(--text)]">
-                    {p.title}
-                  </h3>
-                  <p className="mt-2 text-[var(--muted)] leading-relaxed">
-                    {p.body}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
+        <div className="max-w-2xl">
+          <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
+            02 / care
+          </p>
+          <h2 className="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--text)]">
+            What I care about.
+          </h2>
         </div>
+
+        <ol className="mt-14 grid gap-10 md:grid-cols-3 md:gap-8">
+          {principles.map((p, i) => (
+            <li
+              key={p.title}
+              className="border-t border-[var(--border)] pt-6"
+            >
+              <span className="font-mono text-xs text-[var(--muted)]">
+                0{i + 1}
+              </span>
+              <h3 className="mt-3 text-lg font-semibold text-[var(--text)] leading-snug">
+                {p.title}
+              </h3>
+              <p className="mt-3 text-[var(--muted)] leading-relaxed">
+                {p.body}
+              </p>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );

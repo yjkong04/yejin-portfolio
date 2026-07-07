@@ -1,4 +1,4 @@
-export type ProjectTag = "ML" | "Biomedical" | "Data" | "Social" | "Tools";
+export type ProjectTag = "ML" | "Biomedical" | "Data";
 
 export type Project = {
   slug: string;
@@ -34,15 +34,6 @@ export const projects: Project[] = [
     year: 2026,
     githubUrl: "https://github.com/yjkong04/neovault-database",
   },
-  {
-    slug: "placeholder-sociology",
-    title: "Sociology project (placeholder)",
-    blurb: "Replace with a sociology / social-science piece.",
-    description:
-      "A paper, essay, or applied project from the sociology side. Signals the dual-discipline story to recruiters who value it.",
-    tags: ["Social"],
-    year: 2026,
-  },
 ];
 
-export const allTags: ProjectTag[] = ["ML", "Biomedical", "Data", "Social", "Tools"];
+export const allTags: ProjectTag[] = ["ML", "Biomedical", "Data"];

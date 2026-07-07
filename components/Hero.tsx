@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[85vh] items-center px-6"
+      className="relative flex min-h-[60vh] items-center px-6 pt-16 pb-24"
     >
       <div className="mx-auto w-full max-w-5xl">
         <motion.p

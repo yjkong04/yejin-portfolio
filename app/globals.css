@@ -5,8 +5,8 @@
   --bg: #ffffff;
   --surface: #f8fafc;
   --border: #e2e8f0;
-  --accent: #3b82f6;
-  --accent-hover: #1d4ed8;
+  --accent: #1e3a5f;       /* ink navy — considered, editorial */
+  --accent-hover: #0f2540; /* darker on hover */
   --text: #0f172a;
   --muted: #64748b;
 }
