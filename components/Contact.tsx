@@ -20,13 +20,20 @@ export default function Contact() {
 
         <a
           href={`mailto:${profile.email}`}
-          className="group mt-10 flex items-baseline gap-4 border-y border-[var(--border)] py-6 hover:text-[var(--accent)] transition-colors"
+          className="mt-10 inline-flex items-center rounded-md bg-[var(--accent)] px-6 py-3 text-base font-medium text-white hover:bg-[var(--accent-hover)] transition-colors"
+        >
+          Email me →
+        </a>
+
+        <a
+          href={`mailto:${profile.email}`}
+          className="group mt-6 flex items-baseline gap-4 border-y border-[var(--border)] py-5 hover:text-[var(--accent)] transition-colors"
         >
           <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] group-hover:text-[var(--accent)]">
-            Email
+            Or copy
           </span>
-          <span className="text-lg text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
-            {profile.email} →
+          <span className="text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
+            {profile.email}
           </span>
         </a>
 
