@@ -25,13 +25,14 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/yjkong04/neonatal-ml-learning/tree/main/projects/kramer-classifier",
   },
   {
-    slug: "placeholder-data-viz",
-    title: "Data project (placeholder)",
-    blurb: "Replace with a data / analysis project.",
+    slug: "neovault-database",
+    title: "NeoVault",
+    blurb: "An open-access neonatal database.",
     description:
-      "Something quantitative — an EDA, a dashboard, a statistical study. Say what the question was and what the answer looked like.",
-    tags: ["Data"],
+      "Python-based dataset assembly for neonatal research: a public, reusable data layer that neonatal ML work can build on. In active development.",
+    tags: ["Data", "Biomedical"],
     year: 2026,
+    githubUrl: "https://github.com/yjkong04/neovault-database",
   },
   {
     slug: "placeholder-sociology",
