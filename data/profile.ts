@@ -6,7 +6,7 @@ export const profile = {
     "Right now I do applied ML at a medical device startup, where fairness audits and 510(k) rigor aren't separate concerns from the modeling — they are the modeling. I'd like to keep working at that intersection after I graduate.",
   ],
   location: "Toronto, ON",
-  email: "yejin.kong.1118@gmail.com",
+  email: "yejin.kong@mail.utoronto.ca",
   githubUrl: "https://github.com/yjkong04",
   linkedinUrl: "https://www.linkedin.com/in/yejin-kong",
   resumeUrl: "/resume.pdf",
