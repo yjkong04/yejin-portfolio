@@ -26,7 +26,7 @@ export default function Contact() {
             <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] group-hover:text-[var(--accent)] transition-colors">
               Email
             </span>
-            <span className="font-display text-2xl sm:text-3xl text-[var(--text)] group-hover:text-[var(--accent)] transition-colors">
+            <span className="font-display text-lg sm:text-2xl text-[var(--text)] group-hover:text-[var(--accent)] transition-colors break-all">
               {profile.email} →
             </span>
           </a>
