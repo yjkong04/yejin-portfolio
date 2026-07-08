@@ -1,71 +1,52 @@
 import { profile } from "@/data/profile";
 
 const skillGroups = [
-  {
-    label: "Languages",
-    items: ["Python", "TypeScript", "R", "SQL", "Bash"],
-  },
-  {
-    label: "ML & Data",
-    items: [
-      "PyTorch",
-      "scikit-learn",
-      "pandas",
-      "numpy",
-      "Jupyter",
-      "pgvector",
-    ],
-  },
-  {
-    label: "Biomedical",
-    items: ["Bioconductor", "Nextflow", "Galaxy", "GEO / SRA"],
-  },
-  {
-    label: "Tooling",
-    items: ["Postgres", "Bun", "Next.js", "Docker", "Git"],
-  },
+  { label: "Languages", items: "Python, TypeScript, R, SQL, Bash" },
+  { label: "ML & Data", items: "PyTorch, scikit-learn, pandas, numpy, Jupyter, pgvector" },
+  { label: "Biomedical", items: "Bioconductor, DESeq2, GATK, samtools, NCBI APIs" },
+  { label: "Infrastructure", items: "Git, Docker, Vercel, PostgreSQL, REST" },
 ];
 
 export default function Resume() {
   return (
-    <section id="resume" className="px-6 py-24 sm:py-32">
-      <div className="mx-auto max-w-5xl">
-        <div className="grid gap-12 md:grid-cols-[1fr_2fr] md:gap-16">
+    <section
+      id="resume"
+      className="px-6 py-24 sm:py-28 bg-[var(--surface)] border-t border-[var(--border)]"
+    >
+      <div className="mx-auto max-w-6xl">
+        <div className="md:grid md:grid-cols-[1fr_2fr] md:gap-16 md:items-start">
           <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-              04 / resume
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
+              04 — Resume
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text)]">
-              The short version.
+            <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
+              What I&rsquo;ve learned.
             </h2>
-            <a
-              href={profile.resumeUrl}
-              className="mt-6 inline-flex items-center rounded-md bg-[var(--accent)] px-5 py-2.5 text-sm font-medium text-white hover:bg-[var(--accent-hover)] transition-colors"
-              download
-            >
-              Download PDF ↓
-            </a>
+            {profile.resumeUrl && (
+              <a
+                href={profile.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-8 inline-block border border-[var(--accent)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--bg)] transition-colors rounded-sm"
+              >
+                Download PDF →
+              </a>
+            )}
           </div>
 
-          <div className="space-y-8">
+          <ol className="mt-14 md:mt-0">
             {skillGroups.map((group) => (
-              <div key={group.label}>
-                <h3 className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] mb-3">
+              <li
+                key={group.label}
+                className="border-t border-[var(--border)] py-6 grid grid-cols-[8rem_1fr] gap-6"
+              >
+                <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] pt-0.5">
                   {group.label}
-                </h3>
-                <div className="flex flex-wrap gap-2">
-                  {group.items.map((skill) => (
-                    <span
-                      key={skill}
-                      className="rounded-md border border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-sm text-[var(--text)]"
-                    >
-                      {skill}
-                    </span>
-                  ))}
-                </div>
-              </div>
+                </span>
+                <p className="leading-relaxed text-[var(--text)]">{group.items}</p>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </div>
     </section>
