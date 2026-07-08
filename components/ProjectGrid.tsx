@@ -54,7 +54,7 @@ export default function ProjectGrid() {
         </div>
 
         <motion.div layout>
-          <AnimatePresence mode="popLayout">
+          <AnimatePresence mode="popLayout" initial={false}>
             {filtered.map((project, i) => (
               <ProjectCard key={project.slug} project={project} index={i} />
             ))}

@@ -8,8 +8,8 @@ export default function Hero() {
     <section id="hero" className="px-6 pt-20 pb-24">
       <div className="mx-auto w-full max-w-6xl">
         <motion.p
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 10 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.5, delay: 0.05 }}
           className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]"
         >
@@ -17,8 +17,8 @@ export default function Hero() {
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 20 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.7, delay: 0.15 }}
           className="font-display mt-6 text-7xl sm:text-8xl md:text-[9rem] leading-[0.95] tracking-tight text-[var(--text)]"
         >
@@ -34,8 +34,8 @@ export default function Hero() {
 
         <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
           <motion.p
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 12 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.6, delay: 0.55 }}
             className="font-display italic text-2xl sm:text-3xl max-w-xl leading-snug text-[var(--text)]"
           >
@@ -43,8 +43,8 @@ export default function Hero() {
           </motion.p>
 
           <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 12 }}
+            animate={{ y: 0 }}
             transition={{ duration: 0.6, delay: 0.7 }}
             className="flex flex-wrap items-center gap-3 shrink-0"
           >
