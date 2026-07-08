@@ -16,8 +16,8 @@ export default function Home() {
         <Values />
         <ProjectGrid />
         <Resume />
-        <Contact />
       </main>
+      <Contact />
     </>
   );
 }
