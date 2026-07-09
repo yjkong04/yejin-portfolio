@@ -33,14 +33,22 @@ export default function Hero() {
         />
 
         <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
-          <motion.p
+          <motion.div
             initial={{ y: 12 }}
             animate={{ y: 0 }}
             transition={{ duration: 0.6, delay: 0.55 }}
-            className="font-display italic text-2xl sm:text-3xl max-w-xl leading-snug text-[var(--text)]"
+            className="max-w-xl space-y-3"
           >
-            {profile.tagline}
-          </motion.p>
+            <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)]">
+              Fourth-year at UofT, studying genome biology and sociology.
+            </p>
+            <p className="text-base leading-relaxed text-[var(--muted)]">
+              I do applied ML and operations at a healthtech company, where I split my time between
+              prototyping ML pipelines and building the regulatory infrastructure we need
+              to reach FDA clearance. Looking for data engineering and AI engineering roles
+              at later-stage health-tech companies.
+            </p>
+          </motion.div>
 
           <motion.div
             initial={{ y: 12 }}
