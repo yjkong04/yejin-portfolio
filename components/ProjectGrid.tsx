@@ -26,7 +26,7 @@ export default function ProjectGrid() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-              03 — Projects
+              01 — Projects
             </p>
             <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
               What I&rsquo;ve been building.

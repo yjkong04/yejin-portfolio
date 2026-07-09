@@ -8,7 +8,7 @@ export default function Contact() {
     >
       <div className="mx-auto max-w-6xl">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-          05 — Contact
+          08 — Contact
         </p>
         <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
           Let&rsquo;s talk.
