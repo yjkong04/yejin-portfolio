@@ -10,6 +10,12 @@ export default function About() {
             <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
               Two disciplines, one&nbsp;question.
             </h2>
+            {/* Replace src with actual photo path when available */}
+            <div className="mt-8 w-full aspect-[3/4] max-w-[180px] border border-[var(--border)] bg-[var(--surface)] flex items-end p-3">
+              <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
+                Photo
+              </span>
+            </div>
           </div>
           <div className="space-y-6 text-lg leading-relaxed text-[var(--text)] max-w-prose">
             <p>

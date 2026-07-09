@@ -32,6 +32,20 @@ export default function ProjectCard({ project, index }: Props) {
         <p className="mt-4 leading-relaxed text-[var(--text)] max-w-2xl">
           {project.description}
         </p>
+        {/* Image slot: replace placeholder with imageUrl once screenshots are ready */}
+        <div className="mt-6 max-w-2xl aspect-video border border-[var(--border)] bg-[var(--surface)] flex items-center justify-center">
+          {project.imageUrl ? (
+            <img
+              src={project.imageUrl}
+              alt={project.title}
+              className="w-full h-full object-cover"
+            />
+          ) : (
+            <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
+              Screenshot
+            </span>
+          )}
+        </div>
       </div>
 
       <div className="flex flex-row md:flex-col items-start gap-4 md:gap-5 md:pt-2 md:text-right md:items-end">

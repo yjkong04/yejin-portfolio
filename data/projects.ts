@@ -8,6 +8,7 @@ export type Project = {
   tags: ProjectTag[];
   year: number;
   status?: "in progress";
+  imageUrl?: string;
   githubUrl?: string;
   liveUrl?: string;
   writeupUrl?: string;
