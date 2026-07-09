@@ -36,16 +36,6 @@ export const projects: Project[] = [
     year: 2026,
     status: "in progress",
   },
-  {
-    slug: "neovault-database",
-    title: "NeoVault",
-    blurb: "A public, reusable data layer for neonatal ML research.",
-    description:
-      "Python-based dataset assembly for neonatal research. The goal is a clean, well-documented open-access dataset that other researchers and ML engineers can build on without redoing the data engineering from scratch.",
-    tags: ["Data", "Biomedical"],
-    year: 2026,
-    githubUrl: "https://github.com/yjkong04/neovault-database",
-  },
 ];
 
 export const allTags: ProjectTag[] = ["ML", "Biomedical", "Data"];
