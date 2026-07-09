@@ -65,6 +65,38 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "document-intelligence",
+    title: "Document Intelligence Pipeline",
+    blurb: "End-to-end structured data extraction from mortgage PDFs: OCR, NLP, RAG, and a CV-based classifier.",
+    description:
+      "Built at Outamation during a document intelligence externship. An end-to-end pipeline to extract structured fields from heterogeneous mortgage PDFs using OCR, NLP, and a RAG pipeline with LlamaIndex and open-source LLMs. Separately, a document classification interface using PyMuPDF and regex for cases where structure is consistent enough to not need a language model.",
+    tags: ["ML", "Data"],
+    year: 2025,
+    caseStudy: {
+      problem:
+        "Mortgage processing involves hundreds of document types — applications, disclosures, appraisals, title reports — each with different layouts and field naming conventions. Manual data entry is slow and error-prone. The goal was a pipeline that could ingest an arbitrary mortgage PDF and return structured JSON fields that downstream systems could consume. The hard part isn't extraction, it's that the documents have no consistent structure.",
+      sections: [
+        {
+          heading: "Why RAG, not fine-tuning",
+          body:
+            "The first design question was whether to fine-tune a small LLM to extract fields or to use a RAG pipeline that retrieves relevant chunks before prompting. Fine-tuning would have required labeled training data we didn't have and would have produced a model coupled to the document formats we'd seen. RAG with LlamaIndex gave us a schema-flexible pipeline: we define the fields we want to extract in the prompt, and the retriever finds the relevant passages. New document types don't require retraining — they require adding examples to the index.",
+        },
+        {
+          heading: "The classification problem is different from the extraction problem",
+          body:
+            "Before you can extract fields, you need to know what type of document you're looking at — a 1003 loan application has different fields than a title commitment. I built a separate classification interface using PyMuPDF with a CV and regex approach rather than running every document through the LLM. Many mortgage documents have consistent visual structure (headers, form fields at known positions) that pattern matching handles faster and more reliably than a language model. The LLM path is the fallback for documents that don't match known templates.",
+        },
+        {
+          heading: "Where the pipeline actually breaks",
+          body:
+            "The failure modes that mattered weren't the ones I expected. Scanned PDFs with poor OCR quality degraded extraction significantly — the LLM was getting garbage tokens as context. Handwritten annotations on printed forms were the worst case. I added a pre-processing step to flag low-confidence OCR pages for human review rather than silently passing bad text to the extraction layer. Silent failures in a document intelligence pipeline are worse than explicit failures because they produce plausible-looking wrong output.",
+        },
+      ],
+      reflection:
+        "The right mental model for this type of pipeline is not 'what can the LLM extract' but 'where should the LLM not be involved at all.' The classification layer being regex-based isn't a compromise — it's a better design for the problem. I'd apply that framing earlier next time.",
+    },
+  },
+  {
     slug: "ophthalmic-pipeline",
     title: "Ophthalmic Imaging Data Pipeline",
     blurb: "IEC 62304-aligned data infrastructure for reproducible ML in ophthalmic imaging.",

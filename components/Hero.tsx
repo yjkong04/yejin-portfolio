@@ -46,7 +46,7 @@ export default function Hero() {
             </p>
             <p className="text-sm leading-relaxed text-[var(--muted)]">
               Applied ML and operations at a healthtech company. Looking for data engineering and
-              AI engineering roles at later-stage health-tech companies.
+              AI engineering roles in health-tech and medical AI.
             </p>
           </motion.div>
 

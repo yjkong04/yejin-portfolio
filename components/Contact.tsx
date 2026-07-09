@@ -33,7 +33,7 @@ export default function Contact() {
 
           <div className="border-t border-[var(--border)] pt-10 mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <p className="font-mono text-xs text-[var(--muted)]">
-              Elsewhere: tennis, mostly.
+              Elsewhere: tennis, and learning to read ophthalmoscopes.
             </p>
             <div className="flex gap-6 font-mono text-xs text-[var(--muted)]">
               {profile.githubUrl && (

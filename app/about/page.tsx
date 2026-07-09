@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Values from "@/components/Values";
 import Resume from "@/components/Resume";
 
 const roles = [
@@ -29,10 +28,10 @@ const roles = [
 const papers = [
   {
     title: "Exosome-encapsulated miRNAs as Biomarkers in Huntington's Disease",
-    venue: "IJHSR · Genius Olympiad",
+    venue: "International Journal of Health Sciences and Research",
     year: "2024",
     description:
-      "Statistical analysis of cell-viability metrics at 95% CIs across 50+ neuronal samples. Silver Medal at Genius Olympiad; top 10 of 821 international projects. Published in the International Journal of Health Sciences and Research.",
+      "Statistical analysis of cell-viability metrics at 95% CIs across 50+ neuronal samples. Published in IJHSR. Silver Medal at an international science competition (top 10 of 821 projects across 70 countries).",
   },
   {
     title: "3D Imaging and RNA-seq Analysis of IFNA2-mediated Lung Cancer Cell Death",
@@ -69,26 +68,33 @@ export default function AboutPage() {
           </div>
           <div className="space-y-5 text-lg leading-relaxed text-[var(--text)] max-w-prose">
             <p>
+              I build ML systems for medical devices and the regulatory infrastructure
+              that gets them cleared. Right now that&rsquo;s at a healthtech company,
+              where I prototype ML pipelines on biomedical image and signal data and
+              lead pre-submission meetings with Health Canada and the FDA. Those two
+              things&mdash;the modeling and the regulatory work&mdash;aren&rsquo;t as
+              separate as they look.
+            </p>
+            <p className="text-[var(--muted)]">
               I was raised by my grandparents, who are both eye surgeons. Growing up
               around the clinic gave me an early and specific understanding of what it
-              means for a medical system to work, and what it costs when it doesn&rsquo;t.
-              That&rsquo;s a long way of explaining why I&rsquo;m building an ophthalmic
-              imaging data pipeline in my spare time.
+              means for a medical system to work, and what it costs when it
+              doesn&rsquo;t. That&rsquo;s the context behind the ophthalmic imaging
+              pipeline I&rsquo;m building in my spare time.
             </p>
             <p className="text-[var(--muted)]">
               Studying genome biology and sociology at the same time wasn&rsquo;t an
-              accident. The biology teaches you how biological systems work. The sociology
-              teaches you who those systems serve and who they leave out. In medical AI,
-              that combination is useful. I can build the model and ask the harder question
-              about what the model is actually for.
+              accident. The biology teaches you how biological systems work. The
+              sociology teaches you who those systems serve and who they leave out.
+              In medical AI, that combination matters. I can build the model and ask
+              the harder question about what the model is actually for.
             </p>
             <p className="text-[var(--muted)]">
               Outside of paid work I led the GFI Alternative Protein Project at UofT,
               which I built from scratch: grant applications, Canada&rsquo;s first
-              alt-protein symposium across three universities, a membership that grew 35%.
-              It&rsquo;s evidence of a pattern I&rsquo;ve noticed in myself. I identify
-              something that should exist and then build it, without waiting for someone
-              to assign it.
+              alt-protein symposium across three universities, a membership that grew
+              35%. I notice things that should exist and build them without waiting
+              for someone to assign it.
             </p>
             <p className="font-mono text-xs uppercase tracking-widest text-[var(--muted)] pt-2">
               Genome Biology · Sociology · UofT &rsquo;27 · Toronto, ON
@@ -173,9 +179,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values + Skills */}
+      {/* Skills */}
       <div className="-mx-6">
-        <Values />
         <Resume />
       </div>
     </div>

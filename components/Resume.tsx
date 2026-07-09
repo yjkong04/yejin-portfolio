@@ -8,7 +8,7 @@ const skillGroups = [
   {
     label: "ML & Data Engineering",
     items:
-      "PyTorch, scikit-learn, pandas, NumPy, Dagster, LlamaIndex, pgvector, OCR/NLP, transfer learning, model calibration, RAG pipelines",
+      "PyTorch, scikit-learn, pandas, NumPy, Dagster, LlamaIndex, pgvector, PyMuPDF",
   },
   {
     label: "Regulatory",
@@ -26,7 +26,7 @@ export default function Resume() {
         <div className="md:grid md:grid-cols-[1fr_2fr] md:gap-16 md:items-start">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-              06 — Skills
+              Skills
             </p>
             <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
               Skills.
