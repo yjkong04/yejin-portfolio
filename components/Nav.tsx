@@ -1,13 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
-  { href: "#research", label: "Research" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#projects", label: "Projects" },
+  { href: "/about", label: "About" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Nav() {
@@ -29,21 +28,21 @@ export default function Nav() {
       }`}
     >
       <nav className="mx-auto max-w-6xl px-6 py-4 flex items-baseline justify-between">
-        <a
-          href="#hero"
+        <Link
+          href="/"
           className="font-display text-xl italic tracking-tight text-[var(--text)] hover:text-[var(--accent)] transition-colors"
         >
           Yejin Kong
-        </a>
+        </Link>
         <ul className="flex items-baseline gap-6 font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
           {links.map((link) => (
             <li key={link.href}>
-              <a
+              <Link
                 href={link.href}
                 className="hover:text-[var(--accent)] transition-colors"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

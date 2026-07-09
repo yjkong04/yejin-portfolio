@@ -5,10 +5,10 @@ import { profile } from "@/data/profile";
 
 export default function Hero() {
   return (
-    <section id="hero" className="px-6 pt-20 pb-24">
+    <section id="hero" className="px-6 pt-16 pb-20">
       <div className="mx-auto w-full max-w-6xl">
         <motion.p
-          initial={{ y: 10 }}
+          initial={{ y: 8 }}
           animate={{ y: 0 }}
           transition={{ duration: 0.5, delay: 0.05 }}
           className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]"
@@ -17,10 +17,10 @@ export default function Hero() {
         </motion.p>
 
         <motion.h1
-          initial={{ y: 20 }}
+          initial={{ y: 16 }}
           animate={{ y: 0 }}
-          transition={{ duration: 0.7, delay: 0.15 }}
-          className="font-display mt-6 text-7xl sm:text-8xl md:text-[9rem] leading-[0.95] tracking-tight text-[var(--text)]"
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="font-display mt-4 text-5xl sm:text-6xl md:text-7xl leading-[0.95] tracking-tight text-[var(--text)]"
         >
           Yejin Kong
         </motion.h1>
@@ -28,43 +28,45 @@ export default function Hero() {
         <motion.hr
           initial={{ scaleX: 0 }}
           animate={{ scaleX: 1 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-10 border-0 h-px bg-[var(--text)] origin-left"
+          transition={{ duration: 0.7, delay: 0.3 }}
+          className="mt-7 border-0 h-px bg-[var(--text)] origin-left"
         />
 
-        <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+        <div className="mt-6 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <motion.div
-            initial={{ y: 12 }}
+            initial={{ y: 10 }}
             animate={{ y: 0 }}
-            transition={{ duration: 0.6, delay: 0.55 }}
-            className="max-w-xl space-y-3"
+            transition={{ duration: 0.5, delay: 0.45 }}
+            className="max-w-lg space-y-2"
           >
             <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)]">
-              Fourth-year at UofT, studying genome biology and sociology.
+              I build ML models for medical devices and write the regulatory
+              docs that get them cleared. Those two things aren&rsquo;t separate
+              concerns.
             </p>
-            <p className="text-base leading-relaxed text-[var(--muted)]">
-              I do applied ML and operations at a healthtech company, where I split my time between
-              prototyping ML pipelines and building the regulatory infrastructure we need
-              to reach FDA clearance. Looking for data engineering and AI engineering roles
-              at later-stage health-tech companies.
+            <p className="text-sm leading-relaxed text-[var(--muted)]">
+              Applied ML and operations at a healthtech company. Looking for data engineering and
+              AI engineering roles at later-stage health-tech companies.
             </p>
           </motion.div>
 
           <motion.div
-            initial={{ y: 12 }}
+            initial={{ y: 10 }}
             animate={{ y: 0 }}
-            transition={{ duration: 0.6, delay: 0.7 }}
+            transition={{ duration: 0.5, delay: 0.55 }}
             className="flex flex-wrap items-center gap-3 shrink-0"
           >
             <a
               href="#projects"
-              className="inline-flex items-center rounded-sm bg-[var(--accent)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--bg)] hover:bg-[var(--accent-hover)] transition-colors"
+              className="inline-flex items-center rounded-sm bg-[var(--accent)] px-4 py-2 font-mono text-xs uppercase tracking-widest text-[var(--bg)] hover:bg-[var(--accent-hover)] transition-colors"
             >
               See my work
             </a>
             <a
               href={profile.resumeUrl}
-              className="inline-flex items-center rounded-sm border border-[var(--text)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--text)] hover:bg-[var(--text)] hover:text-[var(--bg)] transition-colors"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center rounded-sm border border-[var(--text)] px-4 py-2 font-mono text-xs uppercase tracking-widest text-[var(--text)] hover:bg-[var(--text)] hover:text-[var(--bg)] transition-colors"
             >
               Resume
             </a>
