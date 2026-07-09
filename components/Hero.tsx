@@ -5,63 +5,71 @@ import { profile } from "@/data/profile";
 
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="relative flex min-h-[60vh] items-center px-6 pt-16 pb-24"
-    >
-      <div className="mx-auto w-full max-w-5xl">
+    <section id="hero" className="px-6 pt-20 pb-24">
+      <div className="mx-auto w-full max-w-6xl">
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 10 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.5, delay: 0.05 }}
-          className="font-mono text-sm text-[var(--accent)]"
+          className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]"
         >
-          hi, i&apos;m
+          Toronto, ON · Genome Biology × Sociology · UofT &rsquo;27
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="mt-3 text-5xl sm:text-6xl md:text-7xl font-semibold tracking-tight text-[var(--text)]"
+          initial={{ y: 20 }}
+          animate={{ y: 0 }}
+          transition={{ duration: 0.7, delay: 0.15 }}
+          className="font-display mt-6 text-7xl sm:text-8xl md:text-[9rem] leading-[0.95] tracking-tight text-[var(--text)]"
         >
-          {profile.name}.
+          Yejin Kong
         </motion.h1>
 
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-6 max-w-2xl text-lg sm:text-xl text-[var(--muted)] leading-relaxed"
-        >
-          {profile.tagline}
-        </motion.p>
+        <motion.hr
+          initial={{ scaleX: 0 }}
+          animate={{ scaleX: 1 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
+          className="mt-10 border-0 h-px bg-[var(--text)] origin-left"
+        />
 
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.45 }}
-          className="mt-10 flex flex-wrap items-center gap-3"
-        >
-          <a
-            href="#projects"
-            className="inline-flex items-center rounded-md bg-[var(--accent)] px-5 py-2.5 text-sm font-medium text-white hover:bg-[var(--accent-hover)] transition-colors"
+        <div className="mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+          <motion.div
+            initial={{ y: 12 }}
+            animate={{ y: 0 }}
+            transition={{ duration: 0.6, delay: 0.55 }}
+            className="max-w-xl space-y-3"
           >
-            See my work
-          </a>
-          <a
-            href={profile.resumeUrl}
-            className="inline-flex items-center rounded-md border border-[var(--border)] px-5 py-2.5 text-sm font-medium text-[var(--text)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
+            <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)]">
+              Fourth-year at UofT, studying genome biology and sociology.
+            </p>
+            <p className="text-base leading-relaxed text-[var(--muted)]">
+              I do applied ML and operations at a healthtech company, where I split my time between
+              prototyping ML pipelines and building the regulatory infrastructure we need
+              to reach FDA clearance. Looking for data engineering and AI engineering roles
+              at later-stage health-tech companies.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ y: 12 }}
+            animate={{ y: 0 }}
+            transition={{ duration: 0.6, delay: 0.7 }}
+            className="flex flex-wrap items-center gap-3 shrink-0"
           >
-            Resume
-          </a>
-          <a
-            href={`mailto:${profile.email}`}
-            className="inline-flex items-center rounded-md px-5 py-2.5 text-sm font-medium text-[var(--muted)] hover:text-[var(--text)] transition-colors"
-          >
-            {profile.email} →
-          </a>
-        </motion.div>
+            <a
+              href="#projects"
+              className="inline-flex items-center rounded-sm bg-[var(--accent)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--bg)] hover:bg-[var(--accent-hover)] transition-colors"
+            >
+              See my work
+            </a>
+            <a
+              href={profile.resumeUrl}
+              className="inline-flex items-center rounded-sm border border-[var(--text)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--text)] hover:bg-[var(--text)] hover:text-[var(--bg)] transition-colors"
+            >
+              Resume
+            </a>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
