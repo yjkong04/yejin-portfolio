@@ -7,6 +7,7 @@ export type Project = {
   description: string;
   tags: ProjectTag[];
   year: number;
+  status?: "in progress";
   githubUrl?: string;
   liveUrl?: string;
   writeupUrl?: string;
@@ -15,21 +16,32 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "kramer-classifier",
-    title: "Kramer Classifier",
+    title: "Neonatal Jaundice Severity Classifier",
     blurb:
-      "Neonatal jaundice severity classification via transfer learning on HAM10000.",
+      "Transfer learning for clinical Kramer-zone staging, with a fairness audit baked in.",
     description:
-      "End-to-end clinical-CNN pipeline: 7-class Kramer-zone staging with class-weighted training, calibration analysis (ECE 0.083), brightness-proxy fairness audit, lighting-robustness augmentation, and temperature scaling. 72.4% test accuracy; minority-class recall improved 2–9× over the unweighted baseline.",
+      "ResNet50 trained on HAM10000 for 7-class neonatal jaundice staging. The accuracy number (72.4%) isn't what I'm proud of. What surrounds it is: leakage-safe evaluation via lesion-level deduplication, a brightness-binned fairness audit, calibration analysis (ECE 0.083, reliability diagrams), and temperature scaling to make the accuracy-vs-recall tradeoff legible. Minority-class recall improved 2-9x over the unweighted baseline.",
     tags: ["ML", "Biomedical"],
     year: 2026,
-    githubUrl: "https://github.com/yjkong04/neonatal-ml-learning/tree/main/projects/kramer-classifier",
+    githubUrl:
+      "https://github.com/yjkong04/neonatal-ml-learning/tree/main/projects/kramer-classifier",
+  },
+  {
+    slug: "ophthalmic-pipeline",
+    title: "Ophthalmic Imaging Data Pipeline",
+    blurb: "IEC 62304-aligned data infrastructure for reproducible ML in ophthalmic imaging.",
+    description:
+      "A Dagster-orchestrated pipeline to ingest, validate, and version ophthalmic imaging datasets. IEC 62304-aligned lineage tracking, automated quality checks, and data drift detection for reproducible ML training. My grandparents are both ophthalmologists. I'm building this in their domain, which makes the correctness constraints feel personal.",
+    tags: ["Data", "Biomedical"],
+    year: 2026,
+    status: "in progress",
   },
   {
     slug: "neovault-database",
     title: "NeoVault",
-    blurb: "An open-access neonatal database.",
+    blurb: "A public, reusable data layer for neonatal ML research.",
     description:
-      "Python-based dataset assembly for neonatal research: a public, reusable data layer that neonatal ML work can build on. In active development.",
+      "Python-based dataset assembly for neonatal research. The goal is a clean, well-documented open-access dataset that other researchers and ML engineers can build on without redoing the data engineering from scratch.",
     tags: ["Data", "Biomedical"],
     year: 2026,
     githubUrl: "https://github.com/yjkong04/neovault-database",
