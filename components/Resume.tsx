@@ -1,10 +1,19 @@
 import { profile } from "@/data/profile";
 
 const skillGroups = [
-  { label: "Languages", items: "Python, TypeScript, R, SQL, Bash" },
-  { label: "ML & Data", items: "PyTorch, scikit-learn, pandas, numpy, Jupyter, pgvector" },
-  { label: "Biomedical", items: "Bioconductor, DESeq2, GATK, samtools, NCBI APIs" },
-  { label: "Infrastructure", items: "Git, Docker, Vercel, PostgreSQL, REST" },
+  {
+    label: "Languages & Tools",
+    items: "Python, TypeScript, R, SQL, Bash, Git, Docker, PostgreSQL",
+  },
+  {
+    label: "ML & Data Engineering",
+    items:
+      "PyTorch, scikit-learn, pandas, NumPy, Dagster, LlamaIndex, pgvector, OCR/NLP, transfer learning, model calibration, RAG pipelines",
+  },
+  {
+    label: "Regulatory",
+    items: "FDA 510(k), ISO 13485, ISO 14971, IEC 62304, Health Canada SaMD",
+  },
 ];
 
 export default function Resume() {
@@ -17,10 +26,10 @@ export default function Resume() {
         <div className="md:grid md:grid-cols-[1fr_2fr] md:gap-16 md:items-start">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-              04 — Resume
+              06 — Skills
             </p>
             <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
-              What I&rsquo;ve learned.
+              Skills.
             </h2>
             {profile.resumeUrl && (
               <a
