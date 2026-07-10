@@ -117,7 +117,7 @@ export default function AboutPage() {
               key={i}
               className="border-t border-[var(--text)] py-8 grid gap-4 md:grid-cols-[4rem_1fr_14rem] md:gap-10"
             >
-              <span className="font-mono text-xs tracking-widest text-[var(--muted)] pt-1">
+              <span className="font-mono text-xs tracking-widest text-[var(--accent)] pt-1">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div>
@@ -155,7 +155,7 @@ export default function AboutPage() {
               key={i}
               className="border-t border-[var(--text)] py-8 grid gap-4 md:grid-cols-[4rem_1fr_14rem] md:gap-10"
             >
-              <span className="font-mono text-xs tracking-widest text-[var(--muted)] pt-1">
+              <span className="font-mono text-xs tracking-widest text-[var(--accent)] pt-1">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div>

@@ -39,7 +39,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.45 }}
             className="max-w-lg space-y-2"
           >
-            <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)]">
+            <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)] border-l-2 border-[var(--accent)] pl-4">
               I build ML models for medical devices and write the regulatory
               docs that get them cleared. Those two things aren&rsquo;t separate
               concerns.
