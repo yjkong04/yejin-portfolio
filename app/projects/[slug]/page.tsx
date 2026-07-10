@@ -25,14 +25,28 @@ export default async function ProjectPage({
       </Link>
 
       <div className="mt-10">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-          {project.tags.join(" · ")} · {project.year}
-          {project.status && ` · ${project.status}`}
-        </p>
+        <div className="flex flex-wrap gap-1.5 mb-4">
+          {project.tags.map((tag) => (
+            <span
+              key={tag}
+              className="font-mono text-xs tracking-wider px-2 py-0.5 bg-[var(--accent-faint)] text-[var(--accent)]"
+            >
+              {tag}
+            </span>
+          ))}
+          <span className="font-mono text-xs tracking-wider px-2 py-0.5 text-[var(--muted)]">
+            {project.year}
+          </span>
+          {project.status && (
+            <span className="font-mono text-xs tracking-wider px-2 py-0.5 bg-[var(--accent-faint)] text-[var(--accent)]">
+              {project.status}
+            </span>
+          )}
+        </div>
         <h1 className="font-display mt-3 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
           {project.title}
         </h1>
-        <p className="font-display italic mt-3 text-xl text-[var(--muted)]">
+        <p className="font-display italic mt-3 text-xl text-[var(--muted)] border-l-2 border-[var(--accent)] pl-4">
           {project.blurb}
         </p>
       </div>
@@ -64,7 +78,7 @@ export default async function ProjectPage({
 
           {project.caseStudy.sections.map((section, i) => (
             <div key={i} className="border-t border-[var(--border)] pt-8">
-              <h3 className="font-display text-xl text-[var(--text)]">
+              <h3 className="font-display text-xl text-[var(--text)] border-l-2 border-[var(--accent)] pl-4">
                 {section.heading}
               </h3>
               <p className="mt-3 leading-relaxed text-[var(--muted)]">
@@ -74,11 +88,11 @@ export default async function ProjectPage({
           ))}
 
           {project.caseStudy.reflection && (
-            <div className="border-t border-[var(--text)] pt-8">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--muted)] mb-3">
+            <div className="mt-10 bg-[var(--accent)] px-8 py-8">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--bg)] opacity-60 mb-4">
                 Reflection
               </p>
-              <p className="font-display italic text-xl leading-snug text-[var(--text)]">
+              <p className="font-display italic text-xl leading-snug text-[var(--bg)]">
                 {project.caseStudy.reflection}
               </p>
             </div>

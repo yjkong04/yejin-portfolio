@@ -25,9 +25,9 @@ export default function ProjectsPreview() {
             <Link
               key={project.slug}
               href={`/projects/${project.slug}`}
-              className="group flex items-baseline gap-6 border-t border-[var(--border)] py-5 hover:text-[var(--accent)] transition-colors"
+              className="group flex items-center gap-6 border-t border-[var(--border)] py-5 -mx-4 px-4 hover:bg-[var(--surface)] transition-colors"
             >
-              <span className="font-mono text-xs tracking-widest text-[var(--muted)] shrink-0 w-6">
+              <span className="font-mono text-xs tracking-widest text-[var(--accent)] shrink-0 w-6">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div className="flex-1 min-w-0">
@@ -35,7 +35,7 @@ export default function ProjectsPreview() {
                   {project.title}
                 </span>
                 {project.status && (
-                  <span className="ml-3 font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
+                  <span className="ml-3 font-mono text-xs uppercase tracking-widest px-1.5 py-0.5 bg-[var(--accent-faint)] text-[var(--accent)]">
                     {project.status}
                   </span>
                 )}
@@ -43,9 +43,16 @@ export default function ProjectsPreview() {
                   {project.blurb}
                 </p>
               </div>
-              <span className="font-mono text-xs tracking-widest text-[var(--muted)] shrink-0">
-                {project.tags.join(" · ")}
-              </span>
+              <div className="hidden sm:flex gap-1.5 shrink-0">
+                {project.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="font-mono text-xs tracking-wider px-2 py-0.5 bg-[var(--accent-faint)] text-[var(--accent)]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
             </Link>
           ))}
         </div>

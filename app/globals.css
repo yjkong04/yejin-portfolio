@@ -9,6 +9,7 @@
   --border: #e2dbcd;
   --accent: #1e3a5f;
   --accent-hover: #0f2540;
+  --accent-faint: #dce4ee;
   --text: #1c1917;
   --muted: #6f6459;
 }
@@ -19,6 +20,7 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
+  --color-accent-faint: var(--accent-faint);
   --color-text: var(--text);
   --color-muted: var(--muted);
 
@@ -35,6 +37,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-sans), system-ui, sans-serif;
+  border-top: 3px solid var(--accent);
 }
 
 .font-display {

@@ -43,7 +43,7 @@ export default function ExperiencePreview() {
               key={i}
               className="flex items-baseline gap-6 border-t border-[var(--border)] py-4"
             >
-              <span className="font-mono text-xs tracking-widest text-[var(--muted)] shrink-0 w-6">
+              <span className="font-mono text-xs tracking-widest text-[var(--accent)] shrink-0 w-6">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div className="flex-1 min-w-0">
