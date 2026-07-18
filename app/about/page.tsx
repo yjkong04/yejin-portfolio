@@ -60,12 +60,7 @@ export default function AboutPage() {
         <h1 className="font-display mt-3 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
           Two disciplines, one question.
         </h1>
-        <div className="mt-10 grid gap-10 md:grid-cols-[180px_1fr] md:gap-16 items-start">
-          <div className="w-full aspect-[3/4] border border-[var(--border)] bg-[var(--surface)] flex items-end p-3">
-            <span className="font-mono text-xs uppercase tracking-widest text-[var(--muted)]">
-              Photo
-            </span>
-          </div>
+        <div className="mt-10">
           <div className="space-y-5 text-lg leading-relaxed text-[var(--text)] max-w-prose">
             <p>
               I build ML systems for medical devices and the regulatory infrastructure
