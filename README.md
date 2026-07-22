@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# yejin-portfolio
 
-## Getting Started
+Personal portfolio site for Yejin Kong — Genome Biology + Sociology at UofT, applied ML for medical devices. Built to introduce the work to health-tech and medical AI recruiters.
 
-First, run the development server:
+**Live**: https://yejin-portfolio-six.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Stack
+
+- [Next.js 16](https://nextjs.org) (App Router, SSG)
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Fraunces (display serif) via `next/font/google`
+- Deployed on [Vercel](https://vercel.com), auto-deploys on push to `main`
+
+## Site map
+
+```
+/                 compact hero + project rows + experience rows + contact
+/about            full bio, experience, research, skills
+/projects         full project listing
+/projects/[slug]  case study detail page
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All copy lives in a typed data layer, not a CMS:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+data/
+├── profile.ts    # name, tagline, bio, links, resume URL
+└── projects.ts   # project entries, tags, case study sections
+```
 
-## Learn More
+Adding a project means adding an object to `data/projects.ts` — no other wiring required, `generateStaticParams` picks it up automatically.
 
-To learn more about Next.js, take a look at the following resources:
+## Design system
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+See [`DESIGN.md`](./DESIGN.md) for the full spec — warm neutral palette, single navy accent, editorial/scientific tone, minimal-intentional constraints (no gradients, icons, or decorative shadows). Read it before making any visual changes.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Development
 
-## Deploy on Vercel
+```bash
+npm install
+npm run dev       # http://localhost:3000
+npm run build     # production build, verifies all routes
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+vercel             # preview deploy
+vercel --prod      # production deploy
+```
+
+The GitHub repo is connected to Vercel — every push to `main` triggers an automatic production deploy.
+
+## TODO
+
+- [ ] Add real headshot to About page
+- [ ] Add project screenshots (`imageUrl` field in `data/projects.ts`)
+- [ ] Custom domain
