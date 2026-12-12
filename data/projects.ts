@@ -26,6 +26,41 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "central-dogma",
+    title: "Central Dogma",
+    blurb:
+      "Multimodal RAG over scientific papers. Every claim points at a passage or a figure.",
+    description:
+      "Answers questions over life-sciences papers by retrieving text and figures together, then cites the passage or figure behind each claim. A viewer highlights that evidence in the paper. The live demo runs on a PubMed Central set.",
+    tags: ["ML", "Biomedical"],
+    year: 2026,
+    githubUrl: "https://github.com/yjkong04/central-dogma",
+    liveUrl: "https://d3kt4p4m7xhc46.cloudfront.net",
+    caseStudy: {
+      problem:
+        "Text-only RAG drops the figures. In a paper, a result often lives in a figure, and the method that explains it lives somewhere else. If the model never sees the figure, it skips the question or invents an answer. I wanted retrieval across both, and an answer that refuses when the corpus does not support the claim.",
+      sections: [
+        {
+          heading: "Hybrid retrieval instead of a bigger prompt",
+          body:
+            "Stuffing a whole paper into the context window does not scale, and it still treats figures as optional. Text chunks and figure records are embedded separately, top-k comes back from each, and those hits are assembled into one window. Adding a paper is an ingest problem, not a retraining problem.",
+        },
+        {
+          heading: "The citation is the point",
+          body:
+            "The generator has to cite a specific passage or figure, and the viewer highlights that source when you select the claim. I score citation precision and recall, groundedness, and refusal on questions the corpus cannot answer. A fluent paragraph with no citation counts as a miss.",
+        },
+        {
+          heading: "What is still unfinished",
+          body:
+            "Scanned PDFs and figures with weak captions are the hard cases. The path that ingests an arbitrary PDF (layout, OCR, async upload) is still in progress. The live demo stays on a curated PubMed Central set, where the figures and captions are clean enough to test the idea honestly.",
+        },
+      ],
+      reflection:
+        "I would have built the refusal set before tuning retrieval. It is easy to make answers look better by letting the model guess. The eval only stays honest if declining to answer is a scored outcome.",
+    },
+  },
+  {
     slug: "kramer-classifier",
     title: "Neonatal Jaundice Severity Classifier",
     blurb: "Transfer learning for Kramer-zone staging, with a fairness audit baked in.",

@@ -3,18 +3,13 @@ import Link from "next/link";
 const roles = [
   {
     title: "Operations Lead & Applied ML Scientist",
-    org: "a healthtech company",
-    period: "Apr 2026 — Present",
+    org: "Healthtech company",
+    period: "Apr 2026 to Present",
   },
   {
     title: "Extern, Document Intelligence",
     org: "Outamation",
     period: "Oct 2025 — Jan 2026",
-  },
-  {
-    title: "President",
-    org: "GFI Alternative Protein Project at UofT",
-    period: "Sep 2024 (ended)",
   },
 ];
 

@@ -4,8 +4,8 @@ import Resume from "@/components/Resume";
 const roles = [
   {
     title: "Operations Lead & Applied ML Scientist",
-    org: "a healthtech company",
-    period: "Apr 2026 — Present",
+    org: "Healthtech company",
+    period: "Apr 2026 to Present",
     description:
       "Applied ML and operations at a healthtech company. I prototype models when the team needs them and keep the technical work lined up with how the company runs.",
   },
@@ -15,13 +15,6 @@ const roles = [
     period: "Oct 2025 — Jan 2026",
     description:
       "Built an end-to-end document intelligence pipeline extracting structured data from mortgage PDFs: OCR, NLP, and a RAG pipeline with LlamaIndex and open-source LLMs. Also built a computer-vision + regex document classification interface using PyMuPDF.",
-  },
-  {
-    title: "President",
-    org: "GFI Alternative Protein Project at UofT",
-    period: "Sep 2024 (ended)",
-    description:
-      "Built this from scratch. Raised $10k+ in grants and sponsorships, organized Canada's first alt-protein symposium across three universities, grew member engagement 35%. Evidence that I'll build something that should exist, even when no one asked me to.",
   },
 ];
 
@@ -63,12 +56,10 @@ export default function AboutPage() {
         <div className="mt-10">
           <div className="space-y-5 text-lg leading-relaxed text-[var(--text)] max-w-prose">
             <p>
-              I build ML systems for medical devices and the regulatory infrastructure
-              that gets them cleared. Right now that&rsquo;s at a healthtech company,
-              where I prototype ML pipelines on biomedical image and signal data and
-              lead pre-submission meetings with Health Canada and the FDA. Those two
-              things&mdash;the modeling and the regulatory work&mdash;aren&rsquo;t as
-              separate as they look.
+              I do applied ML and operations at a healthtech company. The modeling
+              and the work of shipping it are the same job. I prototype models when
+              the team needs them, and I keep the technical work lined up with how
+              the company runs.
             </p>
             <p className="text-[var(--muted)]">
               I was raised by my grandparents, who are both eye surgeons. Growing up

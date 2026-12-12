@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { profile } from "@/data/profile";
 
 export default function Hero() {
   return (
@@ -39,13 +38,12 @@ export default function Hero() {
           className="mt-6 max-w-xl space-y-4"
         >
           <p className="font-display italic text-xl sm:text-2xl leading-snug text-[var(--text)] border-l-2 border-[var(--accent)] pl-4">
-            I build ML models for medical devices and write the regulatory
-            docs that get them cleared. Those two things aren&rsquo;t separate
-            concerns.
+            Applied ML and operations at a healthtech company. The modeling
+            and the work of shipping it are the same job.
           </p>
           <p className="text-sm leading-relaxed text-[var(--muted)] pl-4">
-            Applied ML and operations at a healthtech company. Looking for data engineering and
-            AI engineering roles in health-tech and medical AI.
+            Looking for data engineering and AI engineering roles in health-tech
+            and medical AI.
           </p>
           <div className="flex flex-wrap items-center gap-3 pt-2 pl-4">
             <a
@@ -54,14 +52,7 @@ export default function Hero() {
             >
               See my work
             </a>
-            <a
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center rounded-sm border border-[var(--text)] px-4 py-2 font-mono text-xs uppercase tracking-widest text-[var(--text)] hover:bg-[var(--text)] hover:text-[var(--bg)] transition-colors"
-            >
-              Resume
-            </a>
+            {/* Resume link will be re-added when an updated PDF is ready. */}
           </div>
         </motion.div>
       </div>

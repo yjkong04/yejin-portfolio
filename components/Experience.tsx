@@ -1,8 +1,8 @@
 const roles = [
   {
     title: "Operations Lead & Applied ML Scientist",
-    org: "a healthtech company",
-    period: "Apr 2026 — Present",
+    org: "Healthtech company",
+    period: "Apr 2026 to Present",
     description:
       "Applied ML and operations at a healthtech company. I prototype models when the team needs them and keep the technical work lined up with how the company runs.",
   },
@@ -12,13 +12,6 @@ const roles = [
     period: "Oct 2025 — Jan 2026",
     description:
       "Built an end-to-end document intelligence pipeline extracting structured data from mortgage PDFs: OCR, NLP, and a RAG pipeline with LlamaIndex and open-source LLMs. Also built a computer-vision + regex document classification interface using PyMuPDF.",
-  },
-  {
-    title: "President",
-    org: "GFI Alternative Protein Project at UofT",
-    period: "Sep 2024 (ended)",
-    description:
-      "Built this from scratch. Raised $10k+ in grants and sponsorships, organized Canada's first alt-protein symposium across three universities, grew member engagement 35%. Evidence that I'll build something that should exist, even when no one asked me to.",
   },
 ];
 

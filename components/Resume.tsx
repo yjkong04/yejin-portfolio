@@ -1,5 +1,3 @@
-import { profile } from "@/data/profile";
-
 const skillGroups = [
   {
     label: "Languages & Tools",
@@ -31,16 +29,7 @@ export default function Resume() {
             <h2 className="font-display mt-4 text-4xl sm:text-5xl leading-tight text-[var(--text)]">
               Skills.
             </h2>
-            {profile.resumeUrl && (
-              <a
-                href={profile.resumeUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-8 inline-block border border-[var(--accent)] px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--bg)] transition-colors rounded-sm"
-              >
-                Download PDF →
-              </a>
-            )}
+            {/* Resume PDF will be re-added when an updated file is ready. */}
           </div>
 
           <ol className="mt-14 md:mt-0">

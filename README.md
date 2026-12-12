@@ -1,6 +1,6 @@
 # yejin-portfolio
 
-Personal portfolio site for Yejin Kong — Genome Biology + Sociology at UofT, applied ML for medical devices. Built to introduce the work to health-tech and medical AI recruiters.
+Personal portfolio site for Yejin Kong. Genome Biology and Sociology at UofT, applied ML and operations at a healthtech company. Built to introduce the work to health-tech and medical AI recruiters.
 
 **Live**: https://yejin-portfolio-six.vercel.app
 
@@ -28,7 +28,7 @@ All copy lives in a typed data layer, not a CMS:
 
 ```
 data/
-├── profile.ts    # name, tagline, bio, links, resume URL
+├── profile.ts    # name, tagline, bio, links
 └── projects.ts   # project entries, tags, case study sections
 ```
 
@@ -57,6 +57,7 @@ The GitHub repo is connected to Vercel — every push to `main` triggers an auto
 
 ## TODO
 
+- [ ] Re-add resume PDF when an updated file is ready
 - [ ] Add real headshot to About page
 - [ ] Add project screenshots (`imageUrl` field in `data/projects.ts`)
 - [ ] Custom domain
